@@ -7,7 +7,7 @@ android {
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.darkangel.toolbox"
+        applicationId "com.pirator.menu"
         minSdk 29
         targetSdk 34
         versionCode 1
